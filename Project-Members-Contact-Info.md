@@ -1,8 +1,8 @@
 Project Members Names
 
 Andy Viren
-Rakesh
+Rakesh Kothari
 Landon Synnestvedt
-Grady 
-Jason
+Grady Fields
+Jason Perplshteyn
 
